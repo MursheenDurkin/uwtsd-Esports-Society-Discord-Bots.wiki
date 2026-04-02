@@ -18,9 +18,12 @@
 - [[Getting Started]]
 - [[Rank Tracking]]
 - [[Teams & Rosters|Teams-&-Rosters]]
+- [[Tryouts]]
 - [[Tournaments]]
 - [[Events & Practice|Events-&-Practice]]
 - [[VOD Review]]
+- [[Achievements]]
+- [[Competitive Features]]
 - [[Stats Dashboard]]
 
 ---
