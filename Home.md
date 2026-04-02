@@ -47,4 +47,4 @@ The society runs two custom-built bots — both named after Boston Dynamics robo
 
 ---
 
-*Both bots were built by Durkin, Founding President of UWTSD Esports Society.*
+*Both bots were built by Barney, Founding President of UWTSD Esports Society.*
