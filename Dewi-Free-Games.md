@@ -1,8 +1,8 @@
-# Spot — Free Games Alerts
+# Dewi — Free Games Alerts
 
 ## How It Works
 
-Spot automatically checks for free game promotions every 24 hours from two sources:
+Dewi automatically checks for free game promotions every 24 hours from two sources:
 
 | Source | What It Checks |
 |--------|---------------|

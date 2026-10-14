@@ -1,6 +1,6 @@
 # Tournaments
 
-Atlas supports internal (members vs members) and external (vs other universities) tournaments.
+Owain supports internal (members vs members) and external (vs other universities) tournaments.
 
 ## Formats
 

@@ -1,6 +1,6 @@
 # Achievements
 
-Atlas awards achievements as you compete, practice, and participate. They show on your profile and prove your dedication.
+Owain awards achievements as you compete, practice, and participate. They show on your profile and prove your dedication.
 
 ## How to View
 
@@ -23,10 +23,10 @@ Atlas awards achievements as you compete, practice, and participate. They show o
 | \U0001F396\uFE0F | Veteran | Active member for a full season |
 | \U0001F3AC | Student of the Game | Submit your first VOD for review |
 | \U0001F3AF | Made the Cut | Pass a team tryout |
-| \U0001F510 | Verified Competitor | Verified through Spot AND registered through Atlas |
+| \U0001F510 | Verified Competitor | Verified through Dewi AND registered through Owain |
 
 ## Secret Achievements
 
-There are also **secret achievements** hidden throughout Atlas. You won't know what they are until you unlock them. Keep using the bot and see what you discover...
+There are also **secret achievements** hidden throughout Owain. You won't know what they are until you unlock them. Keep using the bot and see what you discover...
 
 Secret achievements show with a \U0001F510 lock icon. Only you can see your secret achievements — other players can't see them on your profile unless they've earned the same one.

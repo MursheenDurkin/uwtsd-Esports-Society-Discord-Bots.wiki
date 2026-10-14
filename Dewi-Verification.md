@@ -1,4 +1,4 @@
-# Spot — Verification System
+# Dewi — Verification System
 
 ## How It Works
 

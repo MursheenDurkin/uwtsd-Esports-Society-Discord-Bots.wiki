@@ -4,17 +4,17 @@
 
 ---
 
-**Spot — Server Management**
-- [[Spot Overview|Spot]]
-- [[Verification|Spot-Verification]]
-- [[Moderation|Spot-Moderation]]
-- [[Free Games|Spot-Free-Games]]
-- [[Spot's Personality|Spot-Personality]]
+**Dewi — Server Management**
+- [[Dewi Overview|Dewi]]
+- [[Verification|Dewi-Verification]]
+- [[Moderation|Dewi-Moderation]]
+- [[Free Games|Dewi-Free-Games]]
+- [[Dewi's Personality|Dewi-Personality]]
 
 ---
 
-**Atlas — Esports Operations**
-- [[Atlas Overview|Atlas]]
+**Owain — Esports Operations**
+- [[Owain Overview|Owain]]
 - [[Getting Started]]
 - [[Rank Tracking]]
 - [[Teams & Rosters|Teams-&-Rosters]]

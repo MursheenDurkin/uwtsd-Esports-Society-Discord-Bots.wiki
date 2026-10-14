@@ -2,12 +2,12 @@
 
 ## Registration
 
-To compete in tournaments, join a team, or represent UWTSD Esports, you need to register through Atlas.
+To compete in tournaments, join a team, or represent UWTSD Esports, you need to register through Owain.
 
 ### How to Register
 
 1. **Use `/register`** in any channel on the Discord server
-2. Atlas will **DM you** to start the application process
+2. Owain will **DM you** to start the application process
 3. Answer all questions honestly and completely
 
 > **Can't receive DMs?** Go to Server Settings > Privacy Settings > Enable "Allow direct messages from server members"

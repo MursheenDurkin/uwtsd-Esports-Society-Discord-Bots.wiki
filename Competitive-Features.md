@@ -1,6 +1,6 @@
 # Competitive Features
 
-Atlas includes several tools for running competitive esports properly.
+Owain includes several tools for running competitive esports properly.
 
 ## Seasons
 
@@ -20,7 +20,7 @@ Committee tracks head-to-head records against rival universities.
 
 ## Match Day
 
-When a match is coming up, Atlas posts an announcement with:
+When a match is coming up, Owain posts an announcement with:
 - Opponent, game, and time
 - Pre-match checklist (game updated, in VC early, warmed up)
 - Team role ping
@@ -37,7 +37,7 @@ Captains take turns banning maps using the numbered list.
 
 ## Notification Preferences
 
-Control what Atlas DMs you about:
+Control what Owain DMs you about:
 
 | Command | Description |
 |---------|-------------|
@@ -47,4 +47,4 @@ Options: match reminders, practice reminders, rank updates, tournament updates, 
 
 ## Weekly Digest
 
-Atlas auto-posts a weekly summary including new registrations, matches played, and active tournaments.
+Owain auto-posts a weekly summary including new registrations, matches played, and active tournaments.

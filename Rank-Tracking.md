@@ -2,7 +2,7 @@
 
 ## Automatic Tracking
 
-For these games, Atlas checks your rank automatically via APIs:
+For these games, Owain checks your rank automatically via APIs:
 
 | Game | What to Enter |
 |------|---------------|
@@ -26,7 +26,7 @@ For these games, Atlas checks your rank automatically via APIs:
 
 When registering, you can specify your queue type (e.g. Solo/Duo, Competitive, Premier).
 
-Atlas checks ranks weekly and posts updates when they change.
+Owain checks ranks weekly and posts updates when they change.
 
 ## Manual Submission
 

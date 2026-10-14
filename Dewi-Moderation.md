@@ -1,8 +1,8 @@
-# Spot — Moderation
+# Dewi — Moderation
 
 ## Tools
 
-Spot provides a standard moderation toolset for committee members:
+Dewi provides a standard moderation toolset for committee members:
 
 | Action | What It Does |
 |--------|-------------|

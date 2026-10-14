@@ -1,20 +1,20 @@
-# Atlas — Esports Operations Bot
+# Owain — Esports Operations Bot
 
-Atlas is the dedicated esports management bot for the UWTSD Esports Society. Named after the Boston Dynamics Atlas humanoid robot.
+Owain is the dedicated esports management bot for the UWTSD Esports Society. Named after Owain Glyndŵr.
 
 ## Overview
 
 | Field | Detail |
 |-------|--------|
-| **Bot name** | Atlas |
-| **Named after** | Boston Dynamics Atlas (humanoid robot) |
+| **Bot name** | Owain |
+| **Named after** | Owain Glyndŵr |
 | **Platform** | Discord (discord.py 2.x) |
 | **Language** | Python 3.11+ |
 | **Database** | SQLite (via SQLAlchemy async + aiosqlite) |
 | **Hosting** | Railway / Self-hosted (planned) |
 | **Status** | Active — in development |
 
-## What Atlas Handles
+## What Owain Handles
 
 | System | Description |
 |--------|-------------|
@@ -39,6 +39,6 @@ Overwatch 2, Fortnite, Rocket League, Rainbow Six Siege
 - [Captain's Guide](Captains-Guide) — everything a team captain needs
 - [Committee Guide](Committee-Guide) — all admin commands and management tools
 
-## Relationship to Spot
+## Relationship to Dewi
 
-Atlas and Spot are sister bots — both named after Boston Dynamics robots. [Spot](Spot) handles general server management. Atlas handles the competitive esports side.
+Owain and Dewi are sister bots, both named after figures from Welsh history. [Dewi](Dewi) handles general server management. Owain handles the competitive side of the society.

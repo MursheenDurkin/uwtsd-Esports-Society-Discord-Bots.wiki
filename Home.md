@@ -2,39 +2,39 @@
 
 Welcome to the official documentation for the UWTSD Esports Society Discord bots.
 
-The society runs two custom-built bots — both named after Boston Dynamics robots, both built to replace third-party Discord bots with purpose-built solutions.
+The society runs two custom-built bots — both named after figures from Welsh history, both built to replace third-party Discord bots with purpose-built solutions.
 
 ## The Bots
 
 | Bot | Named After | Role |
 |-----|-------------|------|
-| **[Spot](Spot)** | Boston Dynamics Spot (robot dog) | General server management — verification, moderation, announcements, free games |
-| **[Atlas](Atlas)** | Boston Dynamics Atlas (humanoid robot) | Competitive esports — rank tracking, teams, tournaments, events, player profiles |
+| **[Dewi](Dewi)** | Dewi Sant (Saint David), patron saint of Wales | General server management — verification, moderation, announcements, free games |
+| **[Owain](Owain)** | Owain Glyndŵr | Competitive esports — rank tracking, teams, tournaments, events, player profiles |
 
 ## Quick Start
 
 ### New to the server?
-1. Verify your student status through Spot's verification system
+1. Verify your student status through Dewi's verification system
 2. Pick your game roles from the self-assign panels
-3. Use `/register` with Atlas to sign up for competitive play
+3. Use `/register` with Owain to sign up for competitive play
 
 ### Want to compete?
-1. Register with Atlas: `/register`
+1. Register with Owain: `/register`
 2. Complete the DM questionnaire
 3. Wait for committee approval
 4. Join teams, enter tournaments, track your ranks!
 
 ## Documentation
 
-### Spot (Server Management)
-- [[Spot Overview|Spot]]
-- [[Verification|Spot-Verification]]
-- [[Moderation|Spot-Moderation]]
-- [[Free Games|Spot-Free-Games]]
-- [[Spot's Personality|Spot-Personality]]
+### Dewi (Server Management)
+- [[Dewi Overview|Dewi]]
+- [[Verification|Dewi-Verification]]
+- [[Moderation|Dewi-Moderation]]
+- [[Free Games|Dewi-Free-Games]]
+- [[Dewi's Personality|Dewi-Personality]]
 
-### Atlas (Esports Operations)
-- [[Atlas Overview|Atlas]]
+### Owain (Esports Operations)
+- [[Owain Overview|Owain]]
 - [[Getting Started|Getting-Started]]
 - [[Rank Tracking|Rank-Tracking]]
 - [[Teams & Rosters|Teams-&-Rosters]]
