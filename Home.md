@@ -1,15 +1,15 @@
-# UWTSD Esports Society — Bot Documentation
+# UWTSD Esports Society: Bot Documentation
 
 Welcome to the official documentation for the UWTSD Esports Society Discord bots.
 
-The society runs two custom-built bots — both named after figures from Welsh history, both built to replace third-party Discord bots with purpose-built solutions.
+The society runs two custom-built bots, both named after figures from Welsh history, both built to replace third-party Discord bots with purpose-built solutions.
 
 ## The Bots
 
 | Bot | Named After | Role |
 |-----|-------------|------|
-| **[Dewi](Dewi)** | Dewi Sant (Saint David), patron saint of Wales | General server management — verification, moderation, announcements, free games |
-| **[Owain](Owain)** | Owain Glyndŵr | Competitive esports — rank tracking, teams, tournaments, events, player profiles |
+| **[Dewi](Dewi)** | Dewi Sant (Saint David), patron saint of Wales | General server management: verification, moderation, announcements, free games |
+| **[Owain](Owain)** | Owain Glyndŵr | Competitive esports: rank tracking, teams, tournaments, events, player profiles |
 
 ## Quick Start
 

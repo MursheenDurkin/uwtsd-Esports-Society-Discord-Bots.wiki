@@ -1,4 +1,4 @@
-# Dewi — Server Management Bot
+# Dewi: Server Management Bot
 
 Dewi is the official server management Discord bot for the UWTSD Esports Society. Named after Dewi Sant (Saint David), the patron saint of Wales and the Saint David in the university's name.
 
@@ -12,11 +12,11 @@ Dewi is the official server management Discord bot for the UWTSD Esports Society
 | **Language** | Python 3.13 |
 | **Database** | PostgreSQL (via SQLAlchemy async + asyncpg) |
 | **Hosting** | Railway (europe-west4) |
-| **Status** | Active — in development |
+| **Status** | Active: in development |
 
 ## Background
 
-The UWTSD Esports Society was founded with the goal of running the society like a proper esports organisation. The committee decided to replace all third-party Discord bots (MEE6, Carl-bot, etc.) with two custom-built bots — one for server management and one for competitive esports.
+The UWTSD Esports Society was founded with the goal of running the society like a proper esports organisation. The committee decided to replace all third-party Discord bots (MEE6, Carl-bot, etc.) with two custom-built bots, one for server management and one for competitive esports.
 
 Dewi takes its name from Dewi Sant, the patron saint of Wales, in keeping with the university's Welsh heritage. The bot looks after the everyday running of the server so the committee can focus on the society.
 
@@ -38,11 +38,11 @@ Dewi was built by Orin (Barney) and is supervised in the lab by Simon (Techurai)
 
 ## Planned Features
 
-- **AI Integration** — Dewi's keyword responses will be replaced with a live AI assistant (pending Anthropic API budget)
-- **XP & Levelling** — chat activity rewards
-- **Giveaways** — button-enter giveaway system
-- **University Events Feed** — automated university event posts
-- **Twitch Notifications** — go-live alerts for society streamers
+- **AI Integration**: Dewi's keyword responses will be replaced with a live AI assistant (pending Anthropic API budget)
+- **XP & Levelling**: chat activity rewards
+- **Giveaways**: button-enter giveaway system
+- **University Events Feed**: automated university event posts
+- **Twitch Notifications**: go-live alerts for society streamers
 
 ## Relationship to Owain
 

@@ -29,4 +29,4 @@ Owain awards achievements as you compete, practice, and participate. They show o
 
 There are also **secret achievements** hidden throughout Owain. You won't know what they are until you unlock them. Keep using the bot and see what you discover...
 
-Secret achievements show with a \U0001F510 lock icon. Only you can see your secret achievements — other players can't see them on your profile unless they've earned the same one.
+Secret achievements show with a \U0001F510 lock icon. Only you can see your secret achievements, other players can't see them on your profile unless they've earned the same one.

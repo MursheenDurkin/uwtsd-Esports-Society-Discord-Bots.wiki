@@ -4,7 +4,7 @@
 
 ---
 
-**Dewi — Server Management**
+**Dewi. Server Management**
 - [[Dewi Overview|Dewi]]
 - [[Verification|Dewi-Verification]]
 - [[Moderation|Dewi-Moderation]]
@@ -13,7 +13,7 @@
 
 ---
 
-**Owain — Esports Operations**
+**Owain. Esports Operations**
 - [[Owain Overview|Owain]]
 - [[Getting Started]]
 - [[Rank Tracking]]

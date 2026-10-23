@@ -1,4 +1,4 @@
-# Dewi — Moderation
+# Dewi: Moderation
 
 ## Tools
 
@@ -20,4 +20,4 @@ All moderation actions are:
 
 ## Philosophy
 
-The society is run with professional standards. Rules exist to protect the community and ensure everyone has a good experience. Moderation is firm but fair — warnings come first, escalation follows if behaviour doesn't change.
+The society is run with professional standards. Rules exist to protect the community and ensure everyone has a good experience. Moderation is firm but fair, warnings come first, escalation follows if behaviour doesn't change.

@@ -1,4 +1,4 @@
-# Dewi — Free Games Alerts
+# Dewi: Free Games Alerts
 
 ## How It Works
 
@@ -14,7 +14,7 @@ Dewi automatically checks for free game promotions every 24 hours from two sourc
 - Posts new free games to the **#free-games** channel as rich embeds
 - Includes **claim links** so members can grab games directly
 - **Deduplication** prevents the same game appearing twice across sources
-- Posted game IDs are **persisted to the database** — alerts survive bot restarts and redeploys
+- Posted game IDs are **persisted to the database**: alerts survive bot restarts and redeploys
 - Only **PC games** are posted (filtered from GamerPower)
 
 ## Why?

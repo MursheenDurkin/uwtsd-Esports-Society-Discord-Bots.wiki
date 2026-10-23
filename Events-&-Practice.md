@@ -3,9 +3,9 @@
 ## Events
 
 Events include match days, socials, tryouts, and meetings. When posted, RSVP with the buttons:
-- **Going** — you'll be there
-- **Maybe** — you might make it
-- **Can't Make It** — you can't attend
+- **Going**: you'll be there
+- **Maybe**: you might make it
+- **Can't Make It**: you can't attend
 
 | Command | Description |
 |---------|-------------|
@@ -16,7 +16,7 @@ Events include match days, socials, tryouts, and meetings. When posted, RSVP wit
 
 Captains schedule recurring or one-off practice sessions. RSVP the same way.
 
-After practice, captains mark attendance — tracking who showed up and who didn't.
+After practice, captains mark attendance, tracking who showed up and who didn't.
 
 | Command | Description |
 |---------|-------------|

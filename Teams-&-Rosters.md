@@ -29,7 +29,7 @@
 
 **Team Wide**: announcements (read-only), team-chat, strategy, vod-discussion, availability, scrim-requests, match-results, clips-and-highlights, resources, Team Voice, Practice Voice, Coaching Voice
 
-**16 channels total** — all private to team members only.
+**16 channels total**: all private to team members only.
 
 ## Roster Roles
 

@@ -50,6 +50,6 @@ Players must have an **active profile** to be added.
 
 - Post an availability check at the start of each week
 - Schedule recurring practice so your team knows when to show up
-- Use announcements for important updates — it pings the whole team
+- Use announcements for important updates, it pings the whole team
 - Check attendance stats regularly with `/practice stats`
 - Encourage players to submit VODs for coaching feedback
